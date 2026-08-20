@@ -29,13 +29,10 @@ npm pack --dry-run
 
 ## Market catalog
 
-`market/catalog-source.json` and `market/v1/plugins` are standard Market
-source fixtures. The source must be deployed through a same-origin HTTPS JSON
-endpoint with `application/json` content type before it can be registered in
-DSH Community Market. GitHub alone is the repository backlink; it is not an
-install target.
+Deploy `market/worker.mjs` with `npx wrangler deploy`, then register the resulting `https://<worker>/catalog-source.json` in DSH Community Market. The Worker returns same-origin JSON at `/v1/plugins`; GitHub alone is the repository backlink, not an install target. See `market/README.md`.
 
 ## Attribution
 
 The bundled J-Space skill derives from J-Space Cognition Suite V3.6. See
 `THIRD_PARTY_NOTICES.md` and `LICENSE`.
+
