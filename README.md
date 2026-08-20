@@ -1,6 +1,6 @@
 # J-Space Harness
 
-`@2006spy/dsh-jspace-harness` packages the J-Space Cognition Suite as a
+`@spy2006/dsh-jspace-harness` packages the J-Space Cognition Suite as a
 DeepSeek Harness agent preset. It uses Harness-native scoped prompt sections,
 per-agent state, cache-stable turn checkpoints, and durable V3.6/Harness
 verification rather than provider-payload mutation.
@@ -12,7 +12,7 @@ The recommended path is the DSH Plugin Market (dshmarket v1):
 - Publish the npm package (`npm publish` from this repo) at the exact stable
   version listed in the catalog entry.
 - The package is a DSH bundle (`dsh.bundle.patch` → `cordis.patch.yml`): the
-  managed installer mounts `@2006spy/dsh-jspace-harness`, and `index.js`
+  managed installer mounts `@spy2006/dsh-jspace-harness`, and `index.js`
   copies `preset/` into `$DSH_HOME/.agent-presets/jspace-harness` on first
   launch. It deliberately does not overwrite an existing user-owned preset, so
   local customizations remain intact.

@@ -1,6 +1,6 @@
-﻿const item = {
+const item = {
   id: '2006spy/dsh-jspace-harness',
-  name: '@2006spy/dsh-jspace-harness',
+  name: '@spy2006/dsh-jspace-harness',
   displayName: 'J-Space Harness',
   summary: 'Harness-native J-Space cognition preset with scoped prompt control, cache-stable ledger boundaries, and V3.6 verification.',
   homepage: 'https://github.com/2006spy/jspace-harness',
@@ -9,7 +9,7 @@
   categories: ['agent-preset', 'productivity'],
   keywords: ['j-space', 'agent-preset', 'cognition', 'verification'],
   repository: { url: 'https://github.com/2006spy/jspace-harness' },
-  package: { registry: 'npm', name: '@2006spy/dsh-jspace-harness' },
+  package: { registry: 'npm', name: '@spy2006/dsh-jspace-harness' },
   publisher: { name: '2006spy', url: 'https://github.com/2006spy' },
   capabilities: {
     required: ['agent.preset'],

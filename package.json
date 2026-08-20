@@ -1,5 +1,5 @@
 {
-  "name": "@2006spy/dsh-jspace-harness",
+  "name": "@spy2006/dsh-jspace-harness",
   "version": "0.1.0",
   "description": "Harness-native J-Space cognition preset with cache-stable scoped prompt control.",
   "license": "Apache-2.0",
