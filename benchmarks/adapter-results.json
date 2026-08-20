@@ -1,0 +1,18 @@
+{
+    "pi_adapter_parse":  {
+                             "rounds":  20,
+                             "median_ms":  206.535,
+                             "mean_ms":  200.709,
+                             "min_ms":  162.689,
+                             "max_ms":  240.491,
+                             "bytes":  12175
+                         },
+    "harness_adapter_parse":  {
+                                  "rounds":  20,
+                                  "median_ms":  205.755,
+                                  "mean_ms":  212.285,
+                                  "min_ms":  186.086,
+                                  "max_ms":  242.184,
+                                  "bytes":  10852
+                              }
+}

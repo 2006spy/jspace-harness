@@ -1,0 +1,6 @@
+﻿# The Marketplace installer verifies this patch exists inside the npm tarball.
+# The row copies the bundled preset to the DSH user preset root on first launch.
+# Existing user-owned presets are intentionally not overwritten.
+- insert:
+    - id: jspace-harness-preset-installer
+      name: '@2006spy/dsh-jspace-harness'

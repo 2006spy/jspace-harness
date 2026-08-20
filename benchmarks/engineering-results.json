@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "python": "3.12.10",
+    "method": "cold subprocess timings; fresh temporary workspace per controller lifecycle"
+  },
+  "verification": {
+    "upstream_suite": "pass",
+    "harness_suite": "pass",
+    "harness_adapter": "pass"
+  },
+  "timings": {
+    "upstream_verify_suite": {
+      "rounds": 10,
+      "median_ms": 128.546,
+      "mean_ms": 129.839,
+      "min_ms": 122.676,
+      "max_ms": 144.43
+    },
+    "harness_verify_suite_and_adapter": {
+      "rounds": 10,
+      "median_ms": 237.794,
+      "mean_ms": 243.147,
+      "min_ms": 218.138,
+      "max_ms": 300.83
+    },
+    "upstream_controller_lifecycle": {
+      "rounds": 20,
+      "median_ms": 800.299,
+      "mean_ms": 814.206,
+      "min_ms": 774.202,
+      "max_ms": 914.101
+    },
+    "harness_controller_lifecycle": {
+      "rounds": 20,
+      "median_ms": 781.112,
+      "mean_ms": 780.362,
+      "min_ms": 749.431,
+      "max_ms": 836.777
+    },
+    "harness_adapter_parse": {
+      "rounds": 20,
+      "median_ms": 167.934,
+      "mean_ms": 170.144,
+      "min_ms": 157.706,
+      "max_ms": 192.489
+    }
+  },
+  "source_metrics": {
+    "upstream_skill_bytes": 16412,
+    "harness_skill_bytes": 15988,
+    "harness_adapter_bytes": 10852,
+    "static_compact_cache": true,
+    "lazy_full_cache": true,
+    "turn_boundary_checkpoint": true
+  },
+  "limitations": [
+    "Engineering measurements only; not an LLM capability score.",
+    "LLM A/B needs one fixed model, temperature, task suite, token accounting, and multiple trials."
+  ]
+}

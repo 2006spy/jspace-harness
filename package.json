@@ -1,0 +1,48 @@
+{
+  "name": "@2006spy/dsh-jspace-harness",
+  "version": "0.1.0",
+  "description": "Harness-native J-Space cognition preset with cache-stable scoped prompt control.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./preset/*": "./preset/*"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "preset/**",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2006spy/jspace-harness.git"
+  },
+  "homepage": "https://github.com/2006spy/jspace-harness#readme",
+  "bugs": {
+    "url": "https://github.com/2006spy/jspace-harness/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "agent-preset",
+    "j-space",
+    "cognition"
+  ]
+}

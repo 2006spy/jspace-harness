@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-01-01T00:00:00Z",
+  "revision": "0.1.0",
+  "items": [
+    {
+      "id": "2006spy/dsh-jspace-harness",
+      "name": "@2006spy/dsh-jspace-harness",
+      "displayName": "J-Space Harness",
+      "summary": "Harness-native J-Space cognition preset with scoped prompt control, cache-stable ledger boundaries, and V3.6 verification.",
+      "homepage": "https://github.com/2006spy/jspace-harness",
+      "latestVersion": "0.1.0",
+      "license": "Apache-2.0",
+      "categories": ["agent-preset", "productivity"],
+      "keywords": ["j-space", "agent-preset", "cognition", "verification"],
+      "repository": {
+        "url": "https://github.com/2006spy/jspace-harness"
+      },
+      "package": {
+        "registry": "npm",
+        "name": "@2006spy/dsh-jspace-harness"
+      },
+      "publisher": {
+        "name": "2006spy",
+        "url": "https://github.com/2006spy"
+      },
+      "capabilities": {
+        "required": ["agent.preset"],
+        "optional": ["system.prompt", "session.lifecycle"]
+      },
+      "compatibility": {
+        "apiVersion": "1.x",
+        "hosts": ["dsh>=0.1.0-rc.7"]
+      },
+      "updatedAt": "2026-01-01T00:00:00Z"
+    }
+  ],
+  "page": {
+    "total": 1
+  }
+}
+

@@ -1,0 +1,9 @@
+{
+  "method": "same-model, no-tool, blind-scored protocol smoke comparison",
+  "tasks": 10,
+  "rubric": {"correctness_per_task": 2, "verification_per_task": 1, "maximum": 30},
+  "upstream_generic_protocol": {"correctness": 20, "verification": 10, "total": 30},
+  "harness_forced_protocol": {"correctness": 20, "verification": 10, "total": 30},
+  "verdict": "tie",
+  "interpretation": "Both conditions solved every short deterministic task. This result does not measure provider-level prompt caching or long-horizon durability."
+}
