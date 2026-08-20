@@ -30,7 +30,7 @@ the conversation transcript the way the pi adapter does.
 
 ### Via DSH Plugin Market (dshmarket v1) — recommended
 
-The package is published on npm: **`@spy2006/dsh-jspace-harness@0.1.0`**.
+The package is published on npm: **`@spy2006/dsh-jspace-harness@0.1.1`**.
 
 1. Make the catalog entry visible:
    - **DSH 1024Store (auto-collected):** this repository carries the `dsh-plugin`

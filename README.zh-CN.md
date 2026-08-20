@@ -29,7 +29,7 @@ pi 适配那样猜测 provider payload 或改写对话记录。
 
 ### 通过 DSH 插件市场（dshmarket v1）安装——推荐
 
-npm 包已发布：**`@spy2006/dsh-jspace-harness@0.1.0`**。
+npm 包已发布：**`@spy2006/dsh-jspace-harness@0.1.1`**。
 
 1. 让目录条目可见：
    - **DSH 1024Store（自动收录）：** 本仓库带 `dsh-plugin` topic，默认分支已

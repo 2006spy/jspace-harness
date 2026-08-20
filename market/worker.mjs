@@ -4,7 +4,7 @@ const item = {
   displayName: 'J-Space Harness',
   summary: 'Harness-native J-Space cognition preset with scoped prompt control, cache-stable ledger boundaries, and V3.6 verification.',
   homepage: 'https://github.com/2006spy/jspace-harness',
-  latestVersion: '0.1.0',
+  latestVersion: '0.1.1',
   license: 'Apache-2.0',
   categories: ['agent-preset', 'productivity'],
   keywords: ['j-space', 'agent-preset', 'cognition', 'verification'],
@@ -74,7 +74,7 @@ export default {
     return json({
       schemaVersion: '1.0.0',
       generatedAt: '2026-01-01T00:00:00Z',
-      revision: '0.1.0',
+      revision: '0.1.1',
       items,
       page: { total: items.length },
     })
